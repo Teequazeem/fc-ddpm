@@ -1,7 +1,7 @@
 # Data
 
 Nothing in this directory is tracked by git. Download the archive from Zenodo
-(DOI: `10.5281/zenodo.XXXXXXX`) and unpack it here so that the layout is:
+(DOI: `10.5281/zenodo.24567027`) and unpack it here so that the layout is:
 
 | File | Arrays | Shape | Used by |
 |---|---|---|---|

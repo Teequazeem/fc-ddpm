@@ -55,7 +55,7 @@ meaningful.
 ## Data and trained models
 
 The derived datasets and the two checkpoints are archived on Zenodo
-(DOI `10.5281/zenodo.XXXXXXX`). Unpack the archive into `data/`;
+(DOI `10.5281/zenodo.24567027`). Unpack the archive into `data/`;
 [`data/README.md`](data/README.md) lists every file, its arrays and the axis
 conventions.
 
