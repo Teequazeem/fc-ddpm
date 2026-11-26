@@ -1,0 +1,41 @@
+# Minutes-long CPU run on toy data. Checks that every stage executes;
+# the numbers it produces have no scientific meaning.
+seed: 0
+device: cpu
+image_size: 64
+
+diffusion:
+  timesteps: 50
+
+model:
+  base_channels: 16
+  time_dim: 64
+
+optim:
+  iterations: 150
+  batch_size: 8
+  lr: 5.0e-4
+  amp: false
+  log_every: 50
+  save_every: 100
+
+guidance:
+  p_uncond: 0.2
+  field_weight: 0.7
+  scale: 3.0
+
+patches:
+  size: 64
+  stride: 32
+  scale_samples: 2000
+
+nst:
+  size: 64
+  outer_iterations: 2
+  lbfgs_inner: 5
+  vgg_weights: none
+
+detector:
+  epochs: 2
+  batch_size: 8
+  seeds: [0]

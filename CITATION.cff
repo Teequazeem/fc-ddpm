@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "fc-ddpm: fault-conditioned seismic image generation"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/Teequazeem/fc-ddpm"
+authors:
+  - family-names: Agbaje
+    given-names: Tolulope
+  - family-names: Pham
+    given-names: Nam
+  - family-names: Sansal
+    given-names: Altay
+  - family-names: Chen
+    given-names: Yangkang
+preferred-citation:
+  type: article
+  title: "Fault-conditioned seismic image generation using denoising diffusion probabilistic modeling and neural style transfer"
+  journal: "Geophysics"
+  status: submitted
+  year: 2026
+  authors:
+    - family-names: Agbaje
+      given-names: Tolulope
+    - family-names: Pham
+      given-names: Nam
+    - family-names: Sansal
+      given-names: Altay
+    - family-names: Chen
+      given-names: Yangkang

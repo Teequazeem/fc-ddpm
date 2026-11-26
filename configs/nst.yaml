@@ -1,0 +1,13 @@
+# Neural style transfer of the synthetic set.
+seed: 1212
+
+nst:
+  size: 128
+  content_weight: 100.0
+  style_weight: 1.0e+7
+  fk_weight: 50.0
+  tv_weight: 0.0
+  outer_iterations: 300
+  lbfgs_inner: 20
+  agc_window: 50
+  vgg_weights: imagenet

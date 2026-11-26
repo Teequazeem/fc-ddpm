@@ -1,0 +1,17 @@
+# Field volumes for `fcddpm prepare-field`.
+# The byte positions of the inline and crossline numbers in the trace header
+# differ between distributions of these surveys; check them against your
+# copies (e.g. with `segyio`) before running.
+surveys:
+  - name: f3
+    path: data/raw/F3_seismic.segy
+    iline_byte: 189
+    xline_byte: 193
+  - name: kerry
+    path: data/raw/Kerry3D.segy
+    iline_byte: 223
+    xline_byte: 21
+  - name: teapot
+    path: data/raw/TeapotDome_filt_mig.sgy
+    iline_byte: 17
+    xline_byte: 13

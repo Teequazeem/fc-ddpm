@@ -1,0 +1,12 @@
+# Downstream fault-detection comparison.
+seed: 1212
+image_size: 128
+
+detector:
+  epochs: 25
+  batch_size: 16
+  dropout: 0.25
+  val_fraction: 0.2
+  split_seed: 1296
+  threshold: 0.4
+  seeds: [0]

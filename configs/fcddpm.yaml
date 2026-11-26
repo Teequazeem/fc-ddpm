@@ -1,0 +1,29 @@
+# Stage 2: fault-conditioned fine-tuning on stylized pairs (Table 3, FC-DDPM column).
+seed: 1212
+image_size: 128
+
+diffusion:
+  timesteps: 1000
+  cosine_offset: 0.008
+  beta_min: 1.0e-4
+  beta_max: 0.02
+
+model:
+  base_channels: 96
+  time_dim: 256
+
+optim:
+  iterations: 15000
+  batch_size: 16
+  lr: 5.0e-5
+  weight_decay: 1.0e-4
+  ema_decay: 0.999
+  grad_clip: 1.0
+  amp: true
+  save_every: 3000
+
+guidance:
+  p_uncond: 0.2        # probability of replacing the mask by the null condition
+  drop_per: batch      # one draw per minibatch
+  field_weight: 0.7    # weight of the unconditional field-texture term
+  scale: 3.0           # guidance scale s used for sampling

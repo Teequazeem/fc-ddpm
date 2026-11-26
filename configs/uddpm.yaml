@@ -1,0 +1,30 @@
+# Stage 1: unconditional pretraining on field patches (Table 3, U-DDPM column).
+seed: 1212
+image_size: 256
+
+diffusion:
+  timesteps: 1000
+  cosine_offset: 0.008
+  beta_min: 1.0e-4
+  beta_max: 0.02
+
+model:
+  base_channels: 96
+  time_dim: 256
+
+optim:
+  iterations: 50000
+  batch_size: 16
+  lr: 2.0e-4
+  weight_decay: 1.0e-4
+  ema_decay: 0.999
+  grad_clip: 1.0
+  amp: true
+  save_every: 5000
+
+patches:
+  size: 256
+  stride: 128
+  quantile: 99.0
+  min_live_fraction: 0.7
+  min_signal_fraction: 0.2

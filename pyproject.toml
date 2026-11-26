@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fc-ddpm"
+version = "1.0.0"
+description = "Fault-conditioned seismic image generation with denoising diffusion and neural style transfer"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Tolulope Agbaje" },
+    { name = "Nam Pham" },
+    { name = "Altay Sansal" },
+    { name = "Yangkang Chen" },
+]
+keywords = ["seismic", "diffusion", "fault detection", "data augmentation", "geophysics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "torch>=2.1",
+    "pyyaml>=6.0",
+    "matplotlib>=3.7",
+    "scikit-image>=0.21",
+    "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+nst = ["torchvision>=0.16"]
+segy = ["segyio>=1.9"]
+downstream = ["keras>=3.3", "scikit-learn>=1.3"]
+dev = ["pytest>=7.4", "ruff>=0.4"]
+all = ["fc-ddpm[nst,segy,downstream]"]
+
+[project.scripts]
+fcddpm = "fcddpm.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Teequazeem/fc-ddpm"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: end-to-end checks that train small models"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E741", "B905"]
