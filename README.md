@@ -1,8 +1,7 @@
 # fc-ddpm
 
 Code for *Fault-conditioned seismic image generation using denoising diffusion
-probabilistic modeling and neural style transfer* (Agbaje, Pham, Sansal and
-Chen, submitted to *Geophysics*).
+probabilistic modeling and neural style transfer*.
 
 The package trains two diffusion models for post-stack seismic images:
 
